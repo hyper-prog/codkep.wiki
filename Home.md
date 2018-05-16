@@ -6,7 +6,7 @@ CodKep is a lightweight web framework written in [PHP](http://php.net/). It heav
 
 CodKep is designed to build very database active sites where the design is not the primary goal, but the other side lots of database functions forms and queries are used. To achieve this the CodKep have rich set of form generation api.
 
-**Design drictives of CodKep**
+**Design directives of CodKep**
 
 * Try to be simple and fast.
 * Be portable. Easy moving from one server to another, from development site to live, etc.
@@ -25,7 +25,7 @@ CodKep is designed to build very database active sites where the design is not t
 
 ## The main chapters of the documentation
 
-The full documentation is available on [http://hyperprog.com/codkep/doc/index.html](http://hyperprog.com/codkep/doc/index.html) or on your local webserver after the base installation of codkep.
+The full documentation is available on [http://hyperprog.com/codkep/doc/index.html](http://hyperprog.com/codkep/doc/index.html) or on your local web server after the base installation of codkep.
 
 **Chapters:**
 * Installing CodKep
