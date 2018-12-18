@@ -2,7 +2,7 @@
 
 ## What is CodKep
 
-CodKep is a lightweight web framework written in [PHP](http://php.net/). It heavy inspired by the Api of Drupal CMS. It tries to be as robust as Drupal when coding without the bloatness of GUI.
+CodKep is a lightweight web framework written in [PHP](http://php.net/). It heavy inspired by the Api of Drupal CMS (version 7). It tries to be as robust as Drupal when coding without the bloatness of GUI. Although the using of the Api is sometimes similar to Drupal the CodKep does not contains or use any codes from Drupal, it' build on fully own codebase. (Written from scratch) 
 
 CodKep is designed to build very database active sites where the design is not the primary goal, but the other side lots of database functions forms and queries are used. To achieve this the CodKep have rich set of form generation api.
 
