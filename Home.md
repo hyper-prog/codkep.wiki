@@ -25,7 +25,7 @@ CodKep is designed to build very database active sites where the design is not t
 
 ## The main chapters of the documentation
 
-The full documentation is available on [http://hyperprog.com/codkep/doc/index.html](http://hyperprog.com/codkep/doc/index.html) or on your local web server after the base installation of codkep.
+The full documentation is available on [http://hyperprog.com/codkep/doc/index.html](http://hyperprog.com/codkep/doc/index.html) or on your local web server after the base installation of codkep. **The documentation on hyperprog.com can be very outdated. After installing use the local "doc/codkep" url to reach the newest available documentation.**
 
 **Chapters:**
 * Installing CodKep
